@@ -10,5 +10,7 @@ Welcome to the hello-world wiki!
 **bold**
 
 ##unicon#
+---
  ![My Unicorn](https://github.com/unicorn.png)
+---
 <https://github.com/>
