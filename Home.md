@@ -1,6 +1,5 @@
 Welcome to the hello-world wiki!
 
-
 #Latest News#
 ---
 * New members!
@@ -8,9 +7,9 @@ Welcome to the hello-world wiki!
 ---
 *italic*
 **bold**
+
 ##unicon#
 ---
  ![My Unicorn](https://github.com/unicorn.png)
-
 
 <https://github.com/>
