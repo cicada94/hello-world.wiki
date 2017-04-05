@@ -1,10 +1,14 @@
 Welcome to the hello-world wiki!
 
-#Latest News!
+#Latest News#
 * New members!
 * New project!
+
 ---
+
 *italic*
 **bold**
- !(https://github.com/unicorn.png)
+
+##unicon#
+ ![My Unicorn](https://github.com/unicorn.png)
 <https://github.com/>
