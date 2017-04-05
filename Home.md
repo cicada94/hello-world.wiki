@@ -2,8 +2,8 @@ Welcome to the hello-world wiki!
 
 #Latest News#
 ---
-*new member!
-*new project!
++new member!
++new project!
 ---
 *italic*
 **bold**
