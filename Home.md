@@ -3,6 +3,7 @@ Welcome to the hello-world wiki!
 #Latest News#
 ---
 + new member!
+++ cicada
 + new project!
 ---
 *italic*
